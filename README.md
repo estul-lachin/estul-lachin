@@ -1,6 +1,6 @@
-[![Estul Lachin, SOC analyst, Edmonton AB. uig.me: honeypots, detections, investigations, practice labs](assets/banner.png)](https://uig.me)
+[![Estul Lachin, Cybersecurity & SOC, Edmonton AB. uig.me: honeypots, detections, investigations, practice labs](assets/banner.png)](https://uig.me)
 
-SOC analyst in Edmonton, AB. I run two decoy servers on the internet, detect what attackers do on them and
+Cybersecurity & SOC · Edmonton, AB. I run two decoy servers on the internet, detect what attackers do on them and
 investigate each case the way a security operations team does. Everything is at **[uig.me](https://uig.me)**.
 
 - Cybersecurity / SOC Program, Cydeo: alert triage in Splunk and IBM QRadar, phishing analysis, incident reports
